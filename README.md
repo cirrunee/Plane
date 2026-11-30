@@ -54,6 +54,10 @@
 >
 > ## ⚙️ Setup & Usage
 >
+> **Fresh-install recommendation:** Use a currently supported, patched Python release; unpinned installs on Python 3.10 can resolve to versions with published advisories.
+>
+> For an existing Python 3.10 environment, create a fresh environment using a currently supported, patched Python release and reinstall dependencies. Upgrading Python alone does not update existing packages. This is a recommendation, not a change to the project's stated Python support.
+>
 > ### 1. Open the Notebook in Google Colab
 >
 > Open `Copy_of_jupyter.ipynb` in [Google Colab](https://colab.research.google.com/) and make sure a GPU runtime is selected (**Runtime → Change runtime type → T4 GPU**).
